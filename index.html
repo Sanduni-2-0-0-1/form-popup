@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FORM SAMPLE WITH POPUP</title>
+  <link rel="stylesheet" href="styles.css">
+  <!-- Add Font Awesome for social icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+  <!-- 3 Grid Items before the form -->
+  <div class="grid-container">
+    <div class="grid-item" id="gridItem1">
+      <p>Option 1</p>
+    </div>
+    <div class="grid-item" id="gridItem2">
+      <p>Option 2</p>
+    </div>
+    <div class="grid-item" id="gridItem3">
+      <p>Option 3</p>
+    </div>
+  </div>
+
+  <!-- Panel for Sign Up/Sign In Form -->
+  <div class="panel" id="panel">
+    <div class="form-wrapper active" id="signupForm">
+      <form id="signupFormElement">
+        <h1>Signup</h1>
+        <div class="icon-group">
+          <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="social-icon"><i class="fab fa-google"></i></a>
+        </div>
+        <p>Use your email to register</p>
+        <input class="input-group" type="text" placeholder="Full Name" required>
+        <input class="input-group" type="email" placeholder="Email" required>
+        <input class="input-group" type="password" placeholder="Password" required>
+        <button class="button" type="submit">Register</button>
+      </form>
+    </div>
+
+    <!-- Signin Form -->
+    <div class="form-wrapper hidden" id="signinForm">
+      <form>
+        <h1>Welcome Back</h1>
+        <div class="icon-group">
+          <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="social-icon"><i class="fab fa-google"></i></a>
+        </div>
+        <p>Login with your credentials</p>
+        <input class="input-group" type="email" placeholder="Email" required>
+        <input class="input-group" type="password" placeholder="Password" required>
+        <a href="#">Forgot password?</a>
+        <button class="button" type="submit">Login</button>
+      </form>
+    </div>
+
+    <!-- Side Panel with Switch Button -->
+    <div class="side-panel">
+      <h2>Switch Form</h2>
+      <p>Click below to switch between Sign In and Sign Up</p>
+      <button class="button alt" id="switchBtn">Switch</button>
+    </div>
+  </div>
+
+  <!-- Popup Modal Below the Form -->
+  <div class="popup" id="popupModal">
+    <div class="popup-content">
+      <span class="close-btn" id="closePopupBtn">&times;</span>
+      <h2>Success!</h2>
+      <p>You have successfully registered. Welcome to the portal!</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
